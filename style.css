@@ -1,0 +1,62 @@
+body {
+  background: #0b3d2e;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.compteur {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.compteur div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 85px;
+  border: 2px solid #d62828;
+  border-radius: 12px;
+  padding: 5px;
+  box-sizing: border-box;
+}
+.compteur div span:first-child {
+  font-size: 40px;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.compteur div span:last-child {
+  font-size: 16px;
+  color: #fff;
+}
+p {
+  border: 2px solid #d62828;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+h1 {
+  color: #ffd700;
+}
+
+p {
+  max-width: 500px;
+  margin: 0 auto 20px;
+  line-height: 1.6;
+  border: 2px solid #d62828;
+  border-radius: 10px;
+  padding: 15px;
+}
+.pere-noel {
+  position: fixed;
+  bottom: 10px;
+  right: 15px;
+  font-size: 120px;
+  z-index: -1;
+  opacity: 0.9;
+}
