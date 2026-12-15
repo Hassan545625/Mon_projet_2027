@@ -1,4 +1,4 @@
-// const dateCible = new Date(2027, 0, 1, 0, 0, 0);
+const dateCible = new Date(2027, 0, 1, 0, 0, 0);
 
 const jourCible = document.getElementById("jours");
 const heureCible = document.getElementById("heures");
