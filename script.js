@@ -1,4 +1,4 @@
-const dateCible = new Date(2027, 0, 1, 0, 0, 0);
+const dateCible = new Date(2026, 11, 25, 0, 0, 0);
 
 const jourCible = document.getElementById("jours");
 const heureCible = document.getElementById("heures");
@@ -29,3 +29,17 @@ function mettreAjour() {
 const minuteur = setInterval(mettreAjour, 1000);
 
 mettreAjour()
+
+const neige = document.getElementById("neige");
+
+for (let i = 0; i < 50; i++) {
+    const flocon = document.createElement("div");
+    flocon.classList.add("flocon");
+    flocon.textContent = "❄";
+    flocon.style.left = Math.random() * 100 + "vw";
+    flocon.style.fontSize = 10 + Math.random() * 20 + "prix";
+    flocon.style.opacity = 0.4 + Math.random() * 0.6;
+    flocon.style.animationDuration = 4 + Math.random() * 6 + "s";
+    flocon.style.animationDelay = Math.random() * 5 + "s"
+    neige.appendChild(flocon);
+}
