@@ -32,14 +32,14 @@ mettreAjour()
 
 const neige = document.getElementById("neige");
 
-for (let i = 0; i < 1000; i++) {
+for (let i = 0; i < 150; i++) {
     const flocon = document.createElement("div");
     flocon.classList.add("flocon");
     flocon.textContent = "❄";
     flocon.style.left = Math.random() * 100 + "vw";
     flocon.style.fontSize = 10 + Math.random() * 20 + "prix";
     flocon.style.opacity = 0.4 + Math.random() * 0.6;
-    flocon.style.animationDuration = 3 + Math.random() * 6 + "s";
-    flocon.style.animationDelay = Math.random() * 5 + "s"
+    flocon.style.animationDuration = 3 + Math.random() * 4 + "s";
+    flocon.style.animationDelay = Math.random() * 2 + "s"
     neige.appendChild(flocon);
 }
