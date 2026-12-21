@@ -11,13 +11,13 @@ function mettreAjour() {
 
     if (difference <= 0) {
         clearInterval(minuteur);
-        document.querySelector("compteur").textContent = "C'est le moment ! 🎉";
+        document.querySelector(".compteur").textContent = "🎄 Joyeux Noël ! 🎄";
         return;
     }
 
     const jours = Math.floor(difference / (1000 * 60 * 60 *24));
     const heures = Math.floor((difference /(1000 * 60 * 60)) % 24);
-    const minutes = Math.floor((difference /(1000 * 60 * 60)) % 60);
+    const minutes = Math.floor((difference /(1000 * 60)) % 60);
     const secondes = Math.floor((difference /1000) % 60);
 
     jourCible.textContent = String(jours).padStart(2, "0");
