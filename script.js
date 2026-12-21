@@ -32,7 +32,7 @@ mettreAjour()
 
 const neige = document.getElementById("neige");
 
-for (let i = 0; i < 500; i++) {
+for (let i = 0; i < 1000; i++) {
     const flocon = document.createElement("div");
     flocon.classList.add("flocon");
     flocon.textContent = "❄";
