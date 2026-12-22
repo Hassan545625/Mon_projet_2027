@@ -1,14 +1,9 @@
 * {
-   box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-  /* background: #0b3d2e;
-  color: #fff;
-  font-family: Arial, sans-serif;
-  text-align: center;
-  padding: 20px; */
-   margin: 0;
+  margin: 0;
   min-height: 100vh;
   color: white;
   text-align: center;
@@ -38,9 +33,9 @@ body {
 .etoiles {
   position: relative;
   top: 0;
-  left: O;
-  width: 2px;
-  height: 2px;
+  left: 0;
+  width: 5px;
+  height: 5px;
   background: white;
   box-shadow: 50px 80px white, 150px 30px white, 260px 140px white,
     340px 60px white, 420px 200px white, 520px 90px white,
@@ -49,7 +44,7 @@ body {
     90px 300px white, 220px 380px white, 380px 330px white,
     560px 420px white, 700px 360px white, 880px 410px white,
     1000px 340px white, 1200px 390px white;
-  animation: briller 3s infinite alternate;  
+  animation: briller 4s infinite alternate;
 }
 
 @keyframes briller {
@@ -70,16 +65,14 @@ body {
   to { transform: translateY(110vh); }
 }
 
-.contenu {
-  position: relative;
-  z-index: 2;
-  padding: 40px 20px;
-}
-
 .compteur,
 .contenu {
   position: relative;
   z-index: 2;
+}
+
+.contenu {
+  padding: 40px 20px;
 }
 
 .compteur {
@@ -114,23 +107,52 @@ body {
   color: #fff;
 }
 
+
 h1 {
   color: #ffd700;
 }
 
-p {
-  border: 2px solid #d62828;
-  border-radius: 10px;
-  padding: 15px;
+.contenu h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.5rem;
+  text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+  animation: apparition 2s ease both;
 }
 
 p {
   max-width: 500px;
   margin: 0 auto 20px;
   line-height: 1.6;
-  border: 2px solid #d62828;
   border-radius: 10px;
   padding: 15px;
+}
+
+.contenu p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  backdrop-filter: blur(6px);
+  animation: apparition 2s ease both;
+}
+
+.contenu p:nth-of-type(1) { animation-delay: 2s; }
+.contenu p:nth-of-type(2) { animation-delay: 4s; }
+.contenu p:nth-of-type(3) { animation-delay: 6s; }
+
+.contenu p:last-of-type {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.6rem;
+  color: #ffd700;
+}
+
+@keyframes apparition {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
 .pere-noel {
