@@ -43,3 +43,16 @@ for (let i = 0; i < 150; i++) {
     flocon.style.animationDelay = Math.random() * 2 + "s"
     neige.appendChild(flocon);
 }
+
+const musique = document.getElementById("musique");
+const buttonMusique = document.getElementById("btn-musique");
+
+buttonMusique.addEventListener( "click", () => {
+    if (musique.paused) {
+        musique.play();
+        buttonMusique.textContent = "⏸ Pause";
+    } else {
+        musique.pause();
+        buttonMusique.textContent = "🎵 Musique";
+    }
+});
